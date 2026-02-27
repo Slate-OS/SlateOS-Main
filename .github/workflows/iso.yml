@@ -31,7 +31,7 @@ jobs:
           iso_name: slateos-latest.iso
 
       - name: Upload ISO
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: slateos-latest-iso
           path: |
